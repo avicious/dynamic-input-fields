@@ -2,14 +2,14 @@
 
 A lightweight, accessible, and reactive dynamic form component built with **React** and **Lucide React** icons. This component allows users to add, edit, and remove text inputs dynamically while maintaining stable state management.
 
-## 🚀 Features
+## Features
 
 - **Add/Remove Dynamically:** Add as many rows as needed.
 - **Stable State Management:** Uses unique ID tracking instead of array indices to prevent reconciliation bugs.
 - **Accessible UI:** Built-in protection to prevent deleting the last remaining input.
 - **Clean Styling:** Structured for easy CSS customization or Tailwind integration.
 
-## 🛠️ Installation
+## Installation
 
 Ensure you have the required icon library installed:
 
@@ -19,7 +19,7 @@ npm install lucide-react
 yarn add lucide-react
 ```
 
-## 📦 Usage
+## Usage
 
 Simply import the component and drop it into your React application:
 
